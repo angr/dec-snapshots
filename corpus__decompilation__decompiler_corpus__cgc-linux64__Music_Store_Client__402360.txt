@@ -1,9 +1,9 @@
 void cgc_getRandomTerm(char *a0)
 {
     unsigned int v0;  // [bp-0x20]
-    unsigned int j;  // [bp-0x1c]
+    int j;  // [bp-0x1c], Other Possible Types: unsigned int
     unsigned int v2;  // [bp-0x18]
-    unsigned int i;  // [bp-0x14]
+    int i;  // [bp-0x14]
 
     i = 0;
     v2 = 0;
