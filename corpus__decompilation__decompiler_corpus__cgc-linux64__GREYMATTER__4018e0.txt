@@ -1,12 +1,12 @@
-void cgc_random_alpha_lower(char *a0, unsigned long a1)
+void cgc_random_alpha_lower(unsigned char *a0, unsigned long a1)
 {
-    char v0;  // [bp-0x58]
-    char v1;  // [bp-0x49]
-    char *v2;  // [bp-0x48]
+    unsigned char v0;  // [bp-0x58]
+    unsigned char v1;  // [bp-0x49]
+    unsigned char *v2;  // [bp-0x48]
     int i;  // [bp-0x3c]
     unsigned long v4;  // [bp-0x38]
-    char *v5;  // [bp-0x30]
-    unsigned long v6;  // [bp-0x28]
+    unsigned char *v5;  // [bp-0x30]
+    unsigned long v6;  // [bp-0x28], Other Possible Types: unsigned long long
     unsigned int v7;  // [bp-0x1c]
 
     v7 = 0;
@@ -22,7 +22,7 @@ void cgc_random_alpha_lower(char *a0, unsigned long a1)
     } while (v1 & 1);
     for (i = 0; i < a1; i += 1)
     {
-        a0[i] = (v2[i] % 26) + 97;
+        a0[i] = (v0 % 26) + 97;
     }
     return;
 }

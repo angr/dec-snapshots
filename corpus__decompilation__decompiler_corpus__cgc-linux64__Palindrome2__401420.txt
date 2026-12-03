@@ -24,7 +24,7 @@ unsigned int cgc_check(void)
     }
     *v1 = v4;
     if ((v4 % 2) == 1)
-        *v1 = *v1 - 1;
+        *v1 = v4 - 1;
     iter = 0;
     while (1)
     {

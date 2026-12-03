@@ -1,19 +1,24 @@
-typedef struct ustruct_1 {
-    void* field_0;
+typedef struct ustruct_5 {
+    struct ustruct_6 *field_0;
     unsigned int field_8;
-} ustruct_1;
+} ustruct_5;
+
+typedef struct ustruct_6 {
+    struct ustruct_6 *field_0;
+    unsigned int field_8;
+} ustruct_6;
 
 unsigned int main(unsigned int a0, unsigned long long a1)
 {
-    char *v0;  // [bp-0x90]
-    char v1[48];  // [bp-0x88]
+    unsigned char *v0;  // [bp-0x90]
+    unsigned char v1[48];  // [bp-0x88]
     unsigned int v2;  // [bp-0x58]
     unsigned int v3;  // [bp-0x54]
     unsigned int v4;  // [bp-0x50]
-    unsigned int v5;  // [bp-0x4c]
-    char v6[32];  // [bp-0x48]
-    char v7;  // [bp-0x28]
-    ustruct_1 *v8;  // [bp-0x20]
+    unsigned int v5;  // [bp-0x4c], Other Possible Types: unsigned char
+    unsigned char v6[32];  // [bp-0x48]
+    unsigned char v7;  // [bp-0x28]
+    ustruct_5 *v8;  // [bp-0x20]
     unsigned long long v9;  // [bp-0x18]
     unsigned int v10;  // [bp-0x10]
     unsigned int v11;  // [bp-0xc]

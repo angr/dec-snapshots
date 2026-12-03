@@ -1,7 +1,7 @@
 
 unsigned int main(unsigned int a0, unsigned long long a1)
 {
-    char v0;  // [bp-0x6d]
+    unsigned char v0;  // [bp-0x6d]
     int v1;  // [bp-0x6c]
     int v2;  // [bp-0x68]
     int v3;  // [bp-0x64]
@@ -14,7 +14,7 @@ unsigned int main(unsigned int a0, unsigned long long a1)
     int v10;  // [bp-0x38]
     int iter;  // [bp-0x34]
     unsigned long long j;  // [bp-0x30]
-    unsigned long v13;  // [bp-0x28]
+    unsigned long v13;  // [bp-0x28], Other Possible Types: unsigned long long
     unsigned int i;  // [bp-0x1c]
     unsigned long long v15;  // [bp-0x18]
     unsigned int v16;  // [bp-0x10]
@@ -109,7 +109,7 @@ LABEL_401553:
                     iter -= 2;
                     break;
                 }
-                node = *(&v6[iter] - 4);
+                node = v6[iter - 1];
                 if (node >= 0 && node < v10)
                     goto LABEL_40154a;
                 cgc_transmit_all("INVALID PROGRAM COUNTER EXCEPTION\n", 35);
@@ -141,7 +141,7 @@ LABEL_4015d3:
                 cgc_transmit_all("STACK UNDERFLOW EXCEPTION\n", 27);
                 cgc__terminate(0xffffffff);
 LABEL_401647:
-                v6[iter] = *(&v6[iter + -1 * (i >> 3)] - 4);
+                v6[iter] = v6[iter - 1 + -1 * (i >> 3)];
                 break;
             case 6:
                 if (iter < 1)
@@ -149,7 +149,7 @@ LABEL_401647:
                     cgc_transmit_all("STACK UNDERFLOW EXCEPTION\n", 27);
                     cgc__terminate(0xffffffff);
                 }
-                *(&v6[iter] - 4) = v6[iter] + *(&v6[iter] - 4);
+                v6[iter - 1] = v6[iter] + v6[iter - 1];
                 iter -= 1;
                 break;
             case 7:
@@ -158,7 +158,7 @@ LABEL_401647:
                     cgc_transmit_all("STACK UNDERFLOW EXCEPTION\n", 27);
                     cgc__terminate(0xffffffff);
                 }
-                *(&v6[iter] - 4) = *(&v6[iter] - 4) - v6[iter];
+                v6[iter - 1] = v6[iter - 1] - v6[iter];
                 iter -= 1;
                 break;
             }
