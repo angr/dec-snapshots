@@ -1,4 +1,4 @@
-unsigned int cgc_sendSearchString(unsigned int a0, unsigned long a1, unsigned long a2, unsigned long a3, unsigned long a4, unsigned long a5, uint128_t a6, unsigned int a7, uint128_t a8, unsigned int a9, uint128_t a10, unsigned int a11, char a12)
+unsigned int cgc_sendSearchString(unsigned int a0, unsigned long a1, unsigned long a2, unsigned long a3, unsigned long a4, unsigned long a5, unsigned int a6, unsigned int a7, unsigned int a8, unsigned int a9, unsigned int a10, unsigned int a11, char a12)
 {
     uint128_t v0;  // [bp-0x98]
     uint128_t v1;  // [bp-0x88]
@@ -20,9 +20,9 @@ unsigned int cgc_sendSearchString(unsigned int a0, unsigned long a1, unsigned lo
     memcpy(&v5, &v11, 16);
     memcpy(&v4, &v10, 16);
     memcpy(&v3, &a12, 16);
-    v2 = a10;
-    v1 = a8;
-    v0 = a6;
+    v2 = *&a10;
+    v1 = *&a8;
+    v0 = *&a6;
     v8 = cgc_createSearchString();
     v7 = v8;
     v9 = cgc_transmit_all(a0, v7, cgc_strlen(v8));
