@@ -16,7 +16,7 @@ unsigned int cgc_getValue(st_403740_0 *a0, char *a1)
             v1 = 0;
             return v1;
         }
-        if (v0 != 0xfffffffffffffff4 && !cgc_strcmp(a1, v0 + 1))
+        if (v0 != 0xfffffffffffffff4 && !cgc_strcmp(a1, &(&v0->field_8)[1]))
         {
             v1 = v0->field_8;
             return v1;

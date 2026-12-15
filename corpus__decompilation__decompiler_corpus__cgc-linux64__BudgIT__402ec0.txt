@@ -40,7 +40,7 @@ unsigned long long cgc_malloc(unsigned long long a0)
     {
         cgc_remove(iter);
         cgc_insert(cgc_allocated, iter);
-        v3 = &iter[1].padding_0[4];
+        v3 = iter + 1;
         return v3;
     }
     else if (v2 <= cgc_curleft)
@@ -50,7 +50,7 @@ unsigned long long cgc_malloc(unsigned long long a0)
         cgc_lastpage = &cgc_lastpage->padding_0[v2];
         cgc_curleft = cgc_curleft - v2;
         cgc_insert(cgc_allocated, iter);
-        v3 = &iter[1].padding_0[4];
+        v3 = iter + 1;
         return v3;
     }
     else
@@ -73,7 +73,7 @@ unsigned long long cgc_malloc(unsigned long long a0)
             cgc_curleft = 0x1000 - (v2 & 0xfff);
         else
             cgc_curleft = 0;
-        v3 = &iter[1].padding_0[4];
+        v3 = iter + 1;
         return v3;
     }
 }
