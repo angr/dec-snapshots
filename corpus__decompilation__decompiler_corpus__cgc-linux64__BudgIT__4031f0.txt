@@ -1,7 +1,22 @@
 typedef struct ustruct_0 {
-    void* field_0;
-    void* field_8;
+    struct ustruct_1 *field_0;
+    struct ustruct_3 *field_8;
 } ustruct_0;
+
+typedef struct ustruct_1 {
+    struct ustruct_2 *field_0;
+    struct ustruct_3 *field_8;
+} ustruct_1;
+
+typedef struct ustruct_2 {
+    struct ustruct_2 *field_0;
+    struct ustruct_2 *field_8;
+} ustruct_2;
+
+typedef struct ustruct_3 {
+    struct ustruct_1 *field_0;
+    struct ustruct_2 *field_8;
+} ustruct_3;
 
 typedef struct st_403140_0 {
     struct st_403140_0 *field_0;
