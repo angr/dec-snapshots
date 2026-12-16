@@ -91,7 +91,7 @@ unsigned int cgc_request_document(unsigned long a0, long long a1)
                     cgc_strncpy(v1, v8, v6 - 1);
                     *(v1 + v6 - 1) = 6;
                     memset(&v3, 0, 0x100);
-                    *v3 = 6;
+                    v3 = 6;
                     v12 = cgc_canonicalize_path(v3, v1, v6);
                     if (v12)
                     {

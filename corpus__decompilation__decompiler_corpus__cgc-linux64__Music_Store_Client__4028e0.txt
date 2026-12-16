@@ -71,7 +71,7 @@ int main(unsigned int a0, unsigned long long a1)
         memcpy(&v8, &v21, 16);
         memcpy(&v6, &v20, 16);
         memcpy(&v4, &v19, 16);
-        *v0 = *v16;
+        v0 = v16;
         cgc_sendSearchString(1, v35, len, v22, v37, v38, *v0, *(v0 + 8), v17, *(&v17 + 8), v18, *(&v18 + 8), v4);
         cgc_receiveSearchResults(0, &v23, 10);
         v13 = &v0[0];
@@ -81,7 +81,7 @@ int main(unsigned int a0, unsigned long long a1)
         memcpy(&v7, &v19, 16);
         v5 = v18;
         v3 = v17;
-        *v2 = *v16;
+        v2 = v16;
         v1 = v25;
         memcpy(v0, &v23, 16);
         v14 = cgc_selectSong(v39, v35, len, v25, v37, v38, *v0, *(v0 + 8));
