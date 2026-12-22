@@ -7,7 +7,9 @@ void cgc_getRandomTerm(char *a0)
 
     i = 0;
     v2 = 0;
-    for (j = 0; !i; i = cgc_getRandomNumber(50));
+    for (j = 0; !i; i = cgc_getRandomNumber(50))
+    {
+    }
     v2 = cgc_strlen("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ");
     for (j = 0; j < i; j += 1)
     {
