@@ -1,4 +1,4 @@
-extern unsigned int g_402004;
+extern unsigned long long g_402004;
 
 unsigned int cgc_canonicalize_path(long long a0, void* a1, unsigned long a2)
 {
