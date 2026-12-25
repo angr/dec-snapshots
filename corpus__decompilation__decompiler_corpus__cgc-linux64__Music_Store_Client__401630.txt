@@ -4,7 +4,9 @@ char * cgc_strcat(char *a0, char *a1)
     int v0;  // [bp-0x28]
     int iter;  // [bp-0x24]
 
-    for (iter = 0; a0[iter]; iter += 1);
+    for (iter = 0; a0[iter]; iter += 1)
+    {
+    }
     v0 = 0;
     while (1)
     {

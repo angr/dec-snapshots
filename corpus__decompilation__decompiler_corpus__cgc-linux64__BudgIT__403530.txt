@@ -20,7 +20,9 @@ st_403530_0 * cgc_initMap(st_403530_0 *a0)
     }
     else
     {
-        for (iter = a0; iter->field_c; iter = iter - 40);
+        for (iter = a0; iter->field_c; iter = iter - 40)
+        {
+        }
         v2 = iter;
         return v2;
     }
