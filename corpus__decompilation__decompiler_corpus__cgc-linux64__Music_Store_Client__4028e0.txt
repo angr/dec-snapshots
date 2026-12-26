@@ -74,7 +74,7 @@ int main(unsigned int a0, unsigned long long a1)
         *v0 = *v16;
         cgc_sendSearchString(1, v35, len, v22, v37, v38, *v0, *(v0 + 8), v17, *(&v17 + 8), v18, *(&v18 + 8), v4);
         cgc_receiveSearchResults(0, &v23, 10);
-        v13 = &v0[0];
+        v13 = v0;
         v12 = v22;
         memcpy(&v11, &v21, 16);
         memcpy(&v9, &v20, 16);
