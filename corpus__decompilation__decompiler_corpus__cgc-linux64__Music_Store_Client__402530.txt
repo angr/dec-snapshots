@@ -5,7 +5,7 @@ typedef struct st_402530_0 {
     char field_10;
 } st_402530_0;
 
-unsigned int cgc_purchaseSong(unsigned int a0, char *a1, st_402530_0 *a2)
+unsigned int cgc_purchaseSong(unsigned int a0, void* a1, st_402530_0 *a2)
 {
     unsigned int v0;  // [bp-0x38]
     unsigned int v1;  // [bp-0x34]
